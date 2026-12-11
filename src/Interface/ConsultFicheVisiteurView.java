@@ -4,7 +4,7 @@ import java.awt.EventQueue;
 
 import javax.swing.JFrame;
 
-public class ConsultFicheView {
+public class ConsultFicheVisiteurView {
 
 	private JFrame frame;
 
@@ -15,7 +15,7 @@ public class ConsultFicheView {
 		EventQueue.invokeLater(new Runnable() {
 			public void run() {
 				try {
-					ConsultFicheView window = new ConsultFicheView();
+					ConsultFicheVisiteurView window = new ConsultFicheVisiteurView();
 					window.frame.setVisible(true);
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -27,7 +27,7 @@ public class ConsultFicheView {
 	/**
 	 * Create the application.
 	 */
-	public ConsultFicheView() {
+	public ConsultFicheVisiteurView() {
 		initialize();
 	}
 

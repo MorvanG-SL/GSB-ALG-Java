@@ -18,18 +18,18 @@ public class AjoutVisiteurView {
 	private JLabel lblNewLabel_1_3;
 	private JLabel lblNewLabel_1_4;
 	private JLabel lblNewLabel_1_5;
-	private JTextField textField;
-	private JTextField textField_1;
-	private JTextField textField_2;
-	private JTextField textField_3;
-	private JTextField textField_4;
-	private JTextField textField_5;
-	private JButton btnNewButton;
+	private JTextField textFieldNom;
+	private JTextField textFieldPrenom;
+	private JTextField textFieldDateEmbauche;
+	private JTextField textFieldRegion;
+	private JTextField textFieldAdresse;
+	private JTextField textFieldTel;
+	private JButton btnEffacerChamps;
 	private JButton btnEnregistrer;
-	private JButton btnNewButton_1;
-	private JButton btnNewButton_1_1;
-	private JButton btnNewButton_1_2;
-	private JButton btnNewButton_1_3;
+	private JButton btnRedirectionConsulter;
+	private JButton btnRedirectionAjoutVisiteur;
+	private JButton btnRedirectionModif;
+	private JButton btnRedirectionSuppr;
 
 	/**
 	 * Launch the application.
@@ -69,18 +69,18 @@ public class AjoutVisiteurView {
 		frame.getContentPane().add(getLblNewLabel_1_3());
 		frame.getContentPane().add(getLblNewLabel_1_4());
 		frame.getContentPane().add(getLblNewLabel_1_5());
-		frame.getContentPane().add(getTextField());
-		frame.getContentPane().add(getTextField_1());
-		frame.getContentPane().add(getTextField_2());
-		frame.getContentPane().add(getTextField_3());
-		frame.getContentPane().add(getTextField_4());
-		frame.getContentPane().add(getTextField_5());
-		frame.getContentPane().add(getBtnNewButton());
+		frame.getContentPane().add(getTextFieldNom());
+		frame.getContentPane().add(getTextFieldPrenom());
+		frame.getContentPane().add(getTextFieldDateEmbauche());
+		frame.getContentPane().add(getTextFieldRegion());
+		frame.getContentPane().add(getTextFieldAdresse());
+		frame.getContentPane().add(getTextFieldTel());
+		frame.getContentPane().add(getBtnEffacerChamps());
 		frame.getContentPane().add(getBtnEnregistrer());
-		frame.getContentPane().add(getBtnNewButton_1());
-		frame.getContentPane().add(getBtnNewButton_1_1());
-		frame.getContentPane().add(getBtnNewButton_1_2());
-		frame.getContentPane().add(getBtnNewButton_1_3());
+		frame.getContentPane().add(getBtnRedirectionConsulter());
+		frame.getContentPane().add(getBtnRedirectionAjoutVisiteur());
+		frame.getContentPane().add(getBtnRedirectionModif());
+		frame.getContentPane().add(getBtnRedirectionSuppr());
 	}
 
 	private JLabel getLblNewLabel() {
@@ -132,60 +132,60 @@ public class AjoutVisiteurView {
 		}
 		return lblNewLabel_1_5;
 	}
-	private JTextField getTextField() {
-		if (textField == null) {
-			textField = new JTextField();
-			textField.setBounds(114, 82, 86, 20);
-			textField.setColumns(10);
+	private JTextField getTextFieldNom() {
+		if (textFieldNom == null) {
+			textFieldNom = new JTextField();
+			textFieldNom.setBounds(114, 82, 86, 20);
+			textFieldNom.setColumns(10);
 		}
-		return textField;
+		return textFieldNom;
 	}
-	private JTextField getTextField_1() {
-		if (textField_1 == null) {
-			textField_1 = new JTextField();
-			textField_1.setColumns(10);
-			textField_1.setBounds(383, 82, 86, 20);
+	private JTextField getTextFieldPrenom() {
+		if (textFieldPrenom == null) {
+			textFieldPrenom = new JTextField();
+			textFieldPrenom.setColumns(10);
+			textFieldPrenom.setBounds(383, 82, 86, 20);
 		}
-		return textField_1;
+		return textFieldPrenom;
 	}
-	private JTextField getTextField_2() {
-		if (textField_2 == null) {
-			textField_2 = new JTextField();
-			textField_2.setColumns(10);
-			textField_2.setBounds(116, 161, 86, 20);
+	private JTextField getTextFieldDateEmbauche() {
+		if (textFieldDateEmbauche == null) {
+			textFieldDateEmbauche = new JTextField();
+			textFieldDateEmbauche.setColumns(10);
+			textFieldDateEmbauche.setBounds(116, 161, 86, 20);
 		}
-		return textField_2;
+		return textFieldDateEmbauche;
 	}
-	private JTextField getTextField_3() {
-		if (textField_3 == null) {
-			textField_3 = new JTextField();
-			textField_3.setColumns(10);
-			textField_3.setBounds(383, 161, 86, 20);
+	private JTextField getTextFieldRegion() {
+		if (textFieldRegion == null) {
+			textFieldRegion = new JTextField();
+			textFieldRegion.setColumns(10);
+			textFieldRegion.setBounds(383, 161, 86, 20);
 		}
-		return textField_3;
+		return textFieldRegion;
 	}
-	private JTextField getTextField_4() {
-		if (textField_4 == null) {
-			textField_4 = new JTextField();
-			textField_4.setColumns(10);
-			textField_4.setBounds(116, 243, 86, 20);
+	private JTextField getTextFieldAdresse() {
+		if (textFieldAdresse == null) {
+			textFieldAdresse = new JTextField();
+			textFieldAdresse.setColumns(10);
+			textFieldAdresse.setBounds(116, 243, 86, 20);
 		}
-		return textField_4;
+		return textFieldAdresse;
 	}
-	private JTextField getTextField_5() {
-		if (textField_5 == null) {
-			textField_5 = new JTextField();
-			textField_5.setColumns(10);
-			textField_5.setBounds(383, 243, 86, 20);
+	private JTextField getTextFieldTel() {
+		if (textFieldTel == null) {
+			textFieldTel = new JTextField();
+			textFieldTel.setColumns(10);
+			textFieldTel.setBounds(383, 243, 86, 20);
 		}
-		return textField_5;
+		return textFieldTel;
 	}
-	private JButton getBtnNewButton() {
-		if (btnNewButton == null) {
-			btnNewButton = new JButton("Effacer");
-			btnNewButton.setBounds(383, 355, 89, 23);
+	private JButton getBtnEffacerChamps() {
+		if (btnEffacerChamps == null) {
+			btnEffacerChamps = new JButton("Effacer");
+			btnEffacerChamps.setBounds(383, 355, 89, 23);
 		}
-		return btnNewButton;
+		return btnEffacerChamps;
 	}
 	private JButton getBtnEnregistrer() {
 		if (btnEnregistrer == null) {
@@ -194,32 +194,32 @@ public class AjoutVisiteurView {
 		}
 		return btnEnregistrer;
 	}
-	private JButton getBtnNewButton_1() {
-		if (btnNewButton_1 == null) {
-			btnNewButton_1 = new JButton("Consulter");
-			btnNewButton_1.setBounds(10, 399, 89, 23);
+	private JButton getBtnRedirectionConsulter() {
+		if (btnRedirectionConsulter == null) {
+			btnRedirectionConsulter = new JButton("Consulter");
+			btnRedirectionConsulter.setBounds(10, 399, 89, 23);
 		}
-		return btnNewButton_1;
+		return btnRedirectionConsulter;
 	}
-	private JButton getBtnNewButton_1_1() {
-		if (btnNewButton_1_1 == null) {
-			btnNewButton_1_1 = new JButton("Ajouter visiteur");
-			btnNewButton_1_1.setBounds(151, 399, 89, 23);
+	private JButton getBtnRedirectionAjoutVisiteur() {
+		if (btnRedirectionAjoutVisiteur == null) {
+			btnRedirectionAjoutVisiteur = new JButton("Ajouter visiteur");
+			btnRedirectionAjoutVisiteur.setBounds(136, 399, 127, 23);
 		}
-		return btnNewButton_1_1;
+		return btnRedirectionAjoutVisiteur;
 	}
-	private JButton getBtnNewButton_1_2() {
-		if (btnNewButton_1_2 == null) {
-			btnNewButton_1_2 = new JButton("Modifier");
-			btnNewButton_1_2.setBounds(303, 399, 89, 23);
+	private JButton getBtnRedirectionModif() {
+		if (btnRedirectionModif == null) {
+			btnRedirectionModif = new JButton("Modifier");
+			btnRedirectionModif.setBounds(303, 399, 89, 23);
 		}
-		return btnNewButton_1_2;
+		return btnRedirectionModif;
 	}
-	private JButton getBtnNewButton_1_3() {
-		if (btnNewButton_1_3 == null) {
-			btnNewButton_1_3 = new JButton("Supprimer");
-			btnNewButton_1_3.setBounds(458, 399, 89, 23);
+	private JButton getBtnRedirectionSuppr() {
+		if (btnRedirectionSuppr == null) {
+			btnRedirectionSuppr = new JButton("Supprimer");
+			btnRedirectionSuppr.setBounds(458, 399, 89, 23);
 		}
-		return btnNewButton_1_3;
+		return btnRedirectionSuppr;
 	}
 }

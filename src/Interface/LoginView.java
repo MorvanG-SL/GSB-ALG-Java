@@ -11,13 +11,13 @@ import javax.swing.JButton;
 public class LoginView {
 
 	private JFrame frame;
-	private JLabel lblNewLabel;
-	private JLabel lblNewLabel_1;
-	private JTextField textField;
-	private JLabel lblNewLabel_1_1;
-	private JLabel lblNewLabel_1_1_1;
-	private JTextField textField_1;
-	private JButton btnNewButton;
+	private JLabel LabelAuthentif;
+	private JLabel lblNewLabelConnexion;
+	private JTextField textFieldLogin;
+	private JLabel lblNewLabelLogin;
+	private JLabel lblNewLabelMdp;
+	private JTextField textFieldMdp;
+	private JButton btnConfirmConnexion;
 
 	/**
 	 * Launch the application.
@@ -50,66 +50,66 @@ public class LoginView {
 		frame.setBounds(100, 100, 450, 300);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		frame.getContentPane().setLayout(null);
-		frame.getContentPane().add(getLblNewLabel());
-		frame.getContentPane().add(getLblNewLabel_1());
-		frame.getContentPane().add(getTextField());
-		frame.getContentPane().add(getLblNewLabel_1_1());
-		frame.getContentPane().add(getLblNewLabel_1_1_1());
-		frame.getContentPane().add(getTextField_1());
-		frame.getContentPane().add(getBtnNewButton());
+		frame.getContentPane().add(getLabelAuthentif());
+		frame.getContentPane().add(getLblNewLabelConnexion());
+		frame.getContentPane().add(getTextFieldLogin());
+		frame.getContentPane().add(getLblNewLabelLogin());
+		frame.getContentPane().add(getLblNewLabelMdp());
+		frame.getContentPane().add(getTextFieldMdp());
+		frame.getContentPane().add(getBtnConfirmConnexion());
 	}
 
-	private JLabel getLblNewLabel() {
-		if (lblNewLabel == null) {
-			lblNewLabel = new JLabel("GSB - Authentification");
-			lblNewLabel.setBounds(10, 11, 150, 14);
+	private JLabel getLabelAuthentif() {
+		if (LabelAuthentif == null) {
+			LabelAuthentif = new JLabel("GSB - Authentification");
+			LabelAuthentif.setBounds(10, 11, 150, 14);
 		}
-		return lblNewLabel;
+		return LabelAuthentif;
 	}
-	private JLabel getLblNewLabel_1() {
-		if (lblNewLabel_1 == null) {
-			lblNewLabel_1 = new JLabel("Connexion");
-			lblNewLabel_1.setBounds(177, 37, 66, 14);
+	private JLabel getLblNewLabelConnexion() {
+		if (lblNewLabelConnexion == null) {
+			lblNewLabelConnexion = new JLabel("Connexion");
+			lblNewLabelConnexion.setBounds(177, 37, 66, 14);
 		}
-		return lblNewLabel_1;
+		return lblNewLabelConnexion;
 	}
-	private JTextField getTextField() {
-		if (textField == null) {
-			textField = new JTextField();
-			textField.setBounds(164, 84, 86, 20);
-			textField.setColumns(10);
+	private JTextField getTextFieldLogin() {
+		if (textFieldLogin == null) {
+			textFieldLogin = new JTextField();
+			textFieldLogin.setBounds(164, 84, 86, 20);
+			textFieldLogin.setColumns(10);
 		}
-		return textField;
+		return textFieldLogin;
 	}
-	private JLabel getLblNewLabel_1_1() {
-		if (lblNewLabel_1_1 == null) {
-			lblNewLabel_1_1 = new JLabel("Login");
-			lblNewLabel_1_1.setHorizontalAlignment(SwingConstants.CENTER);
-			lblNewLabel_1_1.setBounds(173, 59, 57, 14);
+	private JLabel getLblNewLabelLogin() {
+		if (lblNewLabelLogin == null) {
+			lblNewLabelLogin = new JLabel("Login");
+			lblNewLabelLogin.setHorizontalAlignment(SwingConstants.CENTER);
+			lblNewLabelLogin.setBounds(173, 59, 57, 14);
 		}
-		return lblNewLabel_1_1;
+		return lblNewLabelLogin;
 	}
-	private JLabel getLblNewLabel_1_1_1() {
-		if (lblNewLabel_1_1_1 == null) {
-			lblNewLabel_1_1_1 = new JLabel("Mot de passe");
-			lblNewLabel_1_1_1.setHorizontalAlignment(SwingConstants.CENTER);
-			lblNewLabel_1_1_1.setBounds(164, 119, 86, 14);
+	private JLabel getLblNewLabelMdp() {
+		if (lblNewLabelMdp == null) {
+			lblNewLabelMdp = new JLabel("Mot de passe");
+			lblNewLabelMdp.setHorizontalAlignment(SwingConstants.CENTER);
+			lblNewLabelMdp.setBounds(164, 119, 86, 14);
 		}
-		return lblNewLabel_1_1_1;
+		return lblNewLabelMdp;
 	}
-	private JTextField getTextField_1() {
-		if (textField_1 == null) {
-			textField_1 = new JTextField();
-			textField_1.setColumns(10);
-			textField_1.setBounds(164, 144, 86, 20);
+	private JTextField getTextFieldMdp() {
+		if (textFieldMdp == null) {
+			textFieldMdp = new JTextField();
+			textFieldMdp.setColumns(10);
+			textFieldMdp.setBounds(164, 144, 86, 20);
 		}
-		return textField_1;
+		return textFieldMdp;
 	}
-	private JButton getBtnNewButton() {
-		if (btnNewButton == null) {
-			btnNewButton = new JButton("Se connecter");
-			btnNewButton.setBounds(153, 185, 106, 23);
+	private JButton getBtnConfirmConnexion() {
+		if (btnConfirmConnexion == null) {
+			btnConfirmConnexion = new JButton("Se connecter");
+			btnConfirmConnexion.setBounds(153, 185, 106, 23);
 		}
-		return btnNewButton;
+		return btnConfirmConnexion;
 	}
 }
